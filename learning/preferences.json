@@ -1,0 +1,17 @@
+{
+  "app_usage": {
+    "firefox": 1,
+    "brave": 1,
+    "yt": 3,
+    "youtube yt": 1,
+    "youtube": 1
+  },
+  "preferred_levels": {},
+  "hourly_activity": {
+    "16": 7,
+    "17": 1,
+    "18": 12,
+    "20": 12,
+    "21": 4
+  }
+}

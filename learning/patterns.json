@@ -1,0 +1,110 @@
+{
+  "turn off wifi": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "turn on wifi": {
+    "action": "wifi_on",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "open brave": {
+    "action": "app_open",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "workspace 4": {
+    "action": "hypr_workspace",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "show battery": {
+    "action": "sys_battery",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "run yt": {
+    "action": "app_open",
+    "confidence": 1.0,
+    "count": 3,
+    "total": 3
+  },
+  "lock": {
+    "action": "sys_lock",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "wifi on": {
+    "action": "wifi_on",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "disconnect wifi off": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "connect wifi on": {
+    "action": "wifi_on",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "disconnect wifi": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "connect wifi": {
+    "action": "wifi_on",
+    "confidence": 1.0,
+    "count": 2,
+    "total": 2
+  },
+  "d": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "set volume to 50": {
+    "action": "volume_set",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "vol 50 set volume 50": {
+    "action": "volume_set",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "vol 50": {
+    "action": "volume_set",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "download": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  },
+  "download yt": {
+    "action": "wifi_off",
+    "confidence": 1.0,
+    "count": 1,
+    "total": 1
+  }
+}

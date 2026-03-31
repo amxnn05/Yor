@@ -1,0 +1,14 @@
+[Unit]
+Description=YOR AI Assistant Daemon
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/amxnn05/Yor/yor --daemon
+WorkingDirectory=/home/amxnn05/Yor
+Restart=on-failure
+RestartSec=10
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

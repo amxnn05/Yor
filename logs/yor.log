@@ -1,0 +1,343 @@
+2026-03-26 16:33:50,007 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:33:50,007 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:34:00,358 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:34:00,358 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:34:00,360 [yor.router] WARNING: No match found for: wifi
+2026-03-26 16:34:00,360 [yor.assistant] INFO: No command matched: wifi
+2026-03-26 16:34:16,493 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:34:16,493 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:34:16,493 [yor.router] INFO: Keyword match: turn off wifi → wifi_off
+2026-03-26 16:35:06,225 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:35:06,225 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:35:06,225 [yor.router] INFO: Keyword match: turn off wifi → wifi_off
+2026-03-26 16:35:23,690 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:35:23,690 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:35:23,690 [yor.router] INFO: Keyword match: turn off wifi → wifi_off
+2026-03-26 16:35:37,544 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:35:37,544 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:35:37,545 [yor.router] INFO: Keyword match: turn off wifi → wifi_off
+2026-03-26 16:36:04,053 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:36:04,053 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:36:04,053 [yor.router] INFO: Keyword match: turn on wifi → wifi_on
+2026-03-26 16:36:25,541 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:36:25,541 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:36:25,541 [yor.router] INFO: Keyword match: open firefox → app_open
+2026-03-26 16:36:30,603 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:36:30,603 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:36:30,604 [yor.router] INFO: Keyword match: open brave → app_open
+2026-03-26 16:37:38,410 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:37:38,410 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:37:38,413 [yor.router] WARNING: No match found for: fds
+2026-03-26 16:37:38,413 [yor.assistant] INFO: No command matched: fds
+2026-03-26 16:37:43,240 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:37:43,240 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:37:43,243 [yor.router] WARNING: No match found for: fuck u
+2026-03-26 16:37:43,243 [yor.assistant] INFO: No command matched: fuck u
+2026-03-26 16:39:43,379 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:39:43,379 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:39:43,380 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:43:15,537 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:43:15,537 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:43:15,538 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:43:46,109 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:43:46,109 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:43:46,109 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:46:37,063 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:46:37,063 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:46:37,063 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:46:50,040 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:46:50,040 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:46:50,040 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:47:02,827 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:47:02,827 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:47:02,827 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:47:17,100 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:47:17,100 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:47:17,102 [yor.router] WARNING: No match found for: --wifi
+2026-03-26 16:47:17,102 [yor.assistant] INFO: No command matched: --wifi
+2026-03-26 16:47:55,474 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:47:55,474 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:47:55,474 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:48:21,640 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:48:21,640 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:48:21,640 [yor.voice] INFO: Voice disabled in settings
+2026-03-26 16:53:32,305 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 16:53:32,305 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 16:53:32,591 [yor.voice] INFO: Voice listener started
+2026-03-26 16:53:32,917 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 16:54:51,438 [yor.voice] INFO: Voice listener stopped
+2026-03-26 17:26:29,782 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 17:26:29,782 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 17:26:29,783 [yor.router] INFO: Keyword match: workspace 4 → hypr_workspace
+2026-03-26 18:39:34,486 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:39:34,486 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:39:34,487 [yor.router] INFO: Keyword match: show battery → sys_battery
+2026-03-26 18:40:06,549 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:40:06,549 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:40:06,549 [yor.router] INFO: Keyword match: run yt → app_open
+2026-03-26 18:40:59,779 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:40:59,779 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:40:59,779 [yor.router] INFO: Keyword match: run youtube yt → app_open
+2026-03-26 18:41:02,752 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:41:02,752 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:41:02,752 [yor.router] INFO: Keyword match: run youtube → app_open
+2026-03-26 18:41:07,065 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:41:07,065 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:41:07,065 [yor.router] INFO: Keyword match: run yt → app_open
+2026-03-26 18:55:57,462 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:55:57,462 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:55:57,463 [yor.router] INFO: Keyword match: lock → sys_lock
+2026-03-26 18:56:19,958 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:56:19,958 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:56:19,968 [yor.router] WARNING: No match found for: connect wifi
+2026-03-26 18:56:19,968 [yor.assistant] INFO: No command matched: connect wifi
+2026-03-26 18:56:30,874 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:56:30,875 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:56:30,877 [yor.router] WARNING: No match found for: wifi
+2026-03-26 18:56:30,877 [yor.assistant] INFO: No command matched: wifi
+2026-03-26 18:56:39,329 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:56:39,329 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:56:39,329 [yor.router] INFO: Keyword match: wifi on → wifi_on
+2026-03-26 18:57:06,500 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:06,500 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:19,856 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:19,856 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:19,858 [yor.router] WARNING: No match found for: connect wifi
+2026-03-26 18:57:19,858 [yor.assistant] INFO: No command matched: connect wifi
+2026-03-26 18:57:25,650 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:25,650 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:25,652 [yor.router] WARNING: No match found for: disconnect wifi
+2026-03-26 18:57:25,652 [yor.assistant] INFO: No command matched: disconnect wifi
+2026-03-26 18:57:28,907 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:28,907 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:28,907 [yor.router] INFO: Keyword match: disconnect wifi off → wifi_off
+2026-03-26 18:57:37,437 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:37,438 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:37,438 [yor.router] INFO: Keyword match: connect wifi on → wifi_on
+2026-03-26 18:57:40,375 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:40,375 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:50,622 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:50,622 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:50,624 [yor.router] WARNING: No match found for: disconnect wifi ]
+2026-03-26 18:57:50,624 [yor.assistant] INFO: No command matched: disconnect wifi ]
+2026-03-26 18:57:52,506 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:52,506 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:52,506 [yor.router] INFO: Pattern match: disconnect wifi → wifi_off (conf=1.00)
+2026-03-26 18:57:59,573 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:57:59,573 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:57:59,573 [yor.router] INFO: Pattern match: connect wifi → wifi_on (conf=1.00)
+2026-03-26 18:59:29,844 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 18:59:29,844 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 18:59:29,845 [yor.router] INFO: Pattern match: connect wifi → wifi_on (conf=1.00)
+2026-03-26 19:03:46,387 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 19:03:46,387 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 19:49:15,529 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 19:49:15,529 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 19:49:15,529 [yor.voice] WARNING: Vosk not installed. Voice disabled. Install with: pip install vosk
+2026-03-26 19:49:15,529 [yor.voice] WARNING: PyAudio not installed. Voice disabled. Install with: pip install pyaudio
+2026-03-26 19:49:48,599 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 19:49:48,600 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 19:49:48,925 [yor.voice] INFO: Voice listener started
+2026-03-26 19:49:49,232 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 19:52:01,342 [yor.voice] INFO: Voice listener stopped
+2026-03-26 19:55:54,864 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 19:55:54,864 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 19:55:54,866 [yor.router] WARNING: No match found for: play spotify
+2026-03-26 19:55:54,867 [yor.assistant] INFO: No command matched: play spotify
+2026-03-26 19:57:29,595 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 19:57:29,595 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 19:57:29,595 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-26 20:01:02,625 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-26 20:01:03,609 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-26 20:01:04,362 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-26 20:01:04,829 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-26 20:01:35,873 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:01:35,873 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:01:36,177 [yor.voice] INFO: Voice listener started
+2026-03-26 20:01:36,472 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 20:02:59,752 [yor.voice] INFO: Wake word detected (partial): 'hey your'
+2026-03-26 20:03:00,530 [yor.voice] INFO: Voice command: 'hey ya'
+2026-03-26 20:03:00,534 [yor.router] WARNING: No match found for: hey ya
+2026-03-26 20:03:00,534 [yor.assistant] INFO: No command matched: hey ya
+2026-03-26 20:03:02,837 [yor.voice] INFO: Wake word detected (partial): 'hey your'
+2026-03-26 20:03:03,335 [yor.voice] INFO: Voice command: 'hey ya'
+2026-03-26 20:03:03,335 [yor.router] WARNING: No match found for: hey ya
+2026-03-26 20:03:03,335 [yor.assistant] INFO: No command matched: hey ya
+2026-03-26 20:03:08,193 [yor.voice] INFO: Wake word detected (partial): 'hey you're'
+2026-03-26 20:03:08,962 [yor.voice] INFO: Voice command: 'he owed'
+2026-03-26 20:03:08,963 [yor.router] WARNING: No match found for: he owed
+2026-03-26 20:03:08,963 [yor.assistant] INFO: No command matched: he owed
+2026-03-26 20:03:44,209 [yor.voice] INFO: Voice listener stopped
+2026-03-26 20:03:45,335 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:03:45,335 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:03:45,628 [yor.voice] INFO: Voice listener started
+2026-03-26 20:03:45,700 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 20:03:47,980 [yor.voice] INFO: Wake word detected (partial): 'hey you're'
+2026-03-26 20:03:48,475 [yor.voice] INFO: Voice command: 'he owed'
+2026-03-26 20:03:48,478 [yor.router] WARNING: No match found for: he owed
+2026-03-26 20:03:48,478 [yor.assistant] INFO: No command matched: he owed
+2026-03-26 20:04:09,075 [yor.voice] INFO: Voice listener stopped
+2026-03-26 20:04:10,224 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:04:10,224 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:04:10,508 [yor.voice] INFO: Voice listener started
+2026-03-26 20:04:10,589 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 20:04:30,288 [yor.voice] INFO: Voice listener stopped
+2026-03-26 20:04:31,068 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:04:31,068 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:04:31,353 [yor.voice] INFO: Voice listener started
+2026-03-26 20:04:31,474 [yor.voice] INFO: Listening... Say 'hey yor' to activate
+2026-03-26 20:04:33,808 [yor.voice] INFO: Wake word detected (partial): 'hey you're'
+2026-03-26 20:04:34,302 [yor.voice] INFO: Wake + command: 'd'
+2026-03-26 20:04:34,302 [yor.voice] INFO: Voice command: 'd'
+2026-03-26 20:04:34,302 [yor.router] INFO: Pattern match: d → wifi_off (conf=1.00)
+2026-03-26 20:05:03,438 [yor.voice] INFO: Wake word detected (partial): 'hey you're'
+2026-03-26 20:05:04,213 [yor.voice] INFO: Voice command: 'hey on'
+2026-03-26 20:05:04,216 [yor.router] WARNING: No match found for: hey on
+2026-03-26 20:05:04,216 [yor.assistant] INFO: No command matched: hey on
+2026-03-26 20:05:24,940 [yor.voice] INFO: Wake word detected (partial): 'hey you're'
+2026-03-26 20:05:26,778 [yor.voice] INFO: Wake + command: 'gonna blow dude'
+2026-03-26 20:05:26,778 [yor.voice] INFO: Voice command: 'gonna blow dude'
+2026-03-26 20:05:26,778 [yor.router] WARNING: No match found for: gonna blow dude
+2026-03-26 20:05:26,778 [yor.assistant] INFO: No command matched: gonna blow dude
+2026-03-26 20:05:38,151 [yor.voice] INFO: Wake word detected (partial): 'hey you're done'
+2026-03-26 20:05:39,415 [yor.voice] INFO: Wake + command: 'door knob loaded'
+2026-03-26 20:05:39,415 [yor.voice] INFO: Voice command: 'door knob loaded'
+2026-03-26 20:05:39,415 [yor.router] WARNING: No match found for: door knob loaded
+2026-03-26 20:05:39,415 [yor.assistant] INFO: No command matched: door knob loaded
+2026-03-26 20:05:59,632 [yor.voice] INFO: Voice listener stopped
+2026-03-26 20:06:18,042 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:06:18,042 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:06:18,043 [yor.router] INFO: Keyword match: set volume to 50 → volume_set
+2026-03-26 20:06:43,067 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:06:43,068 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:06:43,070 [yor.router] WARNING: No match found for: vol 50
+2026-03-26 20:06:43,070 [yor.assistant] INFO: No command matched: vol 50
+2026-03-26 20:06:48,297 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:06:48,297 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:06:48,300 [yor.router] WARNING: No match found for: vol 50 volume 50
+2026-03-26 20:06:48,300 [yor.assistant] INFO: No command matched: vol 50 volume 50
+2026-03-26 20:06:54,501 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:06:54,501 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:06:54,501 [yor.router] INFO: Keyword match: vol 50 set volume 50 → volume_set
+2026-03-26 20:07:04,114 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:07:04,114 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:07:09,330 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:07:09,330 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:07:09,330 [yor.router] INFO: Pattern match: vol 50 → volume_set (conf=1.00)
+2026-03-26 20:07:24,603 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:07:24,603 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:07:24,603 [yor.router] INFO: Pattern match: download → wifi_off (conf=1.00)
+2026-03-26 20:07:35,910 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:07:35,910 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:07:35,910 [yor.router] INFO: Pattern match: download yt → wifi_off (conf=1.00)
+2026-03-26 20:07:54,776 [yor.assistant] INFO: Waybar eyes connected
+2026-03-26 20:07:54,776 [yor.assistant] INFO: YOR initialized successfully
+2026-03-26 20:07:54,777 [yor.router] INFO: Keyword match: run yt → app_open
+2026-03-27 16:24:10,832 [yor.assistant] INFO: Waybar eyes connected
+2026-03-27 16:24:10,832 [yor.assistant] INFO: YOR initialized successfully
+2026-03-27 16:24:10,833 [yor.voice] WARNING: Vosk not installed. Voice disabled. Install with: pip install vosk
+2026-03-27 16:24:10,833 [yor.voice] WARNING: PyAudio not installed. Voice disabled. Install with: pip install pyaudio
+2026-03-29 19:48:48,747 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:48:48,747 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:48:48,747 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 19:54:26,507 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 19:54:28,294 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 19:54:28,943 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 19:54:29,260 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 19:54:29,546 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 19:54:45,540 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:54:45,540 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:54:49,111 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:54:49,111 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:54:49,947 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:54:49,947 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:54:50,743 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:54:50,743 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:54:51,556 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:54:51,556 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:55:00,415 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 19:55:00,415 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 19:55:30,964 [yor.daemon] INFO: Received signal 15, shutting down
+2026-03-29 19:55:30,964 [yor.daemon] INFO: Daemon stopped
+2026-03-29 20:07:55,890 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:07:55,890 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:07:55,891 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 20:08:44,887 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:08:45,862 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:11:07,614 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:11:07,614 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:11:07,614 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 20:11:59,024 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:11:59,579 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:12:04,246 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:12:04,246 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:12:04,246 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 20:13:12,450 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:13:12,779 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:15:27,760 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:15:27,760 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:15:27,761 [yor.router] INFO: Keyword match: set volume to 50 → volume_set
+2026-03-29 20:17:54,460 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:17:54,460 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:17:54,460 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 20:18:11,216 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:18:11,216 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:18:11,227 [yor.router] WARNING: No match found for: set volome 30
+2026-03-29 20:18:11,227 [yor.assistant] INFO: No command matched: set volome 30
+2026-03-29 20:18:14,083 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:18:14,083 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:18:14,083 [yor.router] INFO: Keyword match: set volume 30 → volume_set
+2026-03-29 20:18:16,300 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:18:16,300 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:18:16,301 [yor.router] INFO: Keyword match: set volume 30 → volume_set
+2026-03-29 20:18:19,801 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:18:19,801 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:18:19,802 [yor.router] INFO: Keyword match: set volume 10 → volume_set
+2026-03-29 20:20:23,603 [yor.daemon] INFO: Received signal 2, shutting down
+2026-03-29 20:20:25,217 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:20:25,217 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:20:25,220 [yor.activity] INFO: Activity monitor started
+2026-03-29 20:20:25,220 [yor.daemon] INFO: Daemon started (poll_interval=30s)
+2026-03-29 20:48:18,565 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:48:18,572 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:48:35,482 [yor.llm] ERROR: Gemini execution error: Command '['gemini', '-p', 'You are a command parser for a Linux system assistant. Convert the user\'s natural language input into a structured JSON command.\n\nRULES:\n1. Output ONLY valid JSON, no other text\n2. The "action" field MUST be one of these valid actions: ["app_close", "app_list", "app_open", "brightness_down", "brightness_set", "brightness_set_10", "brightness_up", "hypr_close_window", "hypr_float", "hypr_fullscreen", "hypr_move_left", "hypr_move_right", "hypr_workspace", "lock_screen", "notify_battery", "notify_critical", "script_list", "script_run", "sys_battery", "sys_info", "sys_lock", "sys_reboot", "sys_shutdown", "sys_suspend", "sys_uptime", "volume_down", "volume_max", "volume_mute", "volume_set", "volume_unmute", "volume_up", "wifi_connect", "wifi_list", "wifi_off", "wifi_on", "wifi_status"]\n3. The "params" field should contain any extracted parameters\n4. If the input doesn\'t match any action, output: {"action": "unknown", "params": {}}\n\nContext: The user\'s last action was \'brightness_up\' on module \'brightness\'.\nUser input: "What is the capital of France?"\n\nOutput JSON:', '-o', 'json']' timed out after 15 seconds
+2026-03-29 20:51:16,210 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:51:16,210 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:53:39,505 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:53:39,505 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:53:56,436 [yor.llm] ERROR: Gemini execution error: Command '['gemini', '-p', 'You are a command parser for a Linux system assistant. Convert the user\'s natural language input into a structured JSON command.\n\nRULES:\n1. Output ONLY valid JSON, no other text\n2. The "action" field MUST be one of these valid actions: ["app_close", "app_list", "app_open", "brightness_down", "brightness_set", "brightness_set_10", "brightness_up", "hypr_close_window", "hypr_float", "hypr_fullscreen", "hypr_move_left", "hypr_move_right", "hypr_workspace", "lock_screen", "notify_battery", "notify_critical", "script_list", "script_run", "sys_battery", "sys_info", "sys_lock", "sys_reboot", "sys_shutdown", "sys_suspend", "sys_uptime", "volume_down", "volume_max", "volume_mute", "volume_set", "volume_unmute", "volume_up", "wifi_connect", "wifi_list", "wifi_off", "wifi_on", "wifi_status"]\n3. The "params" field should contain any extracted parameters\n4. If the input doesn\'t match any action, output: {"action": "unknown", "params": {}}\n\nUser input: "What is the capital of France?"\n\nOutput JSON:', '-o', 'json']' timed out after 15 seconds
+2026-03-29 20:55:31,499 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:55:31,499 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:55:54,662 [yor.llm] WARNING: LLM returned invalid action: unknown
+2026-03-29 20:55:54,665 [yor.router] WARNING: No match found for: What is the capital of France?
+2026-03-29 20:56:38,283 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:56:38,284 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:56:57,076 [yor.llm] WARNING: LLM returned invalid action: unknown
+2026-03-29 20:56:57,079 [yor.router] WARNING: No match found for: What is the capital of France?
+2026-03-29 20:57:12,119 [yor.assistant] INFO: Chat mode activated: What is the capital of France?
+2026-03-29 20:59:49,574 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 20:59:49,574 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 20:59:49,575 [yor.router] INFO: Pattern match: how to connect backend to forntend → wifi_off (conf=1.00)
+2026-03-29 21:00:19,049 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 21:00:19,049 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 21:00:19,049 [yor.router] INFO: Pattern match: what is capitall of india → wifi_off (conf=1.00)
+2026-03-29 21:00:42,546 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 21:00:42,546 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 21:00:42,546 [yor.router] INFO: Pattern match: what is capital of india → wifi_off (conf=1.00)
+2026-03-29 21:00:54,679 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 21:00:54,679 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 21:00:54,679 [yor.router] INFO: Keyword match: turn off wifi → wifi_off
+2026-03-29 21:01:15,059 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 21:01:15,059 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 21:01:15,060 [yor.router] INFO: Pattern match: how to connect backend to forntend → wifi_off (conf=1.00)
+2026-03-29 21:01:28,846 [yor.assistant] INFO: Waybar eyes connected
+2026-03-29 21:01:28,846 [yor.assistant] INFO: YOR initialized successfully
+2026-03-29 21:01:50,480 [yor.llm] WARNING: LLM returned invalid action: unknown
+2026-03-29 21:01:50,483 [yor.router] WARNING: No match found for: Tell me a short joke
+2026-03-29 21:02:05,342 [yor.assistant] INFO: Chat mode activated: Tell me a short joke
+2026-03-31 20:15:35,569 [yor.assistant] INFO: Waybar eyes connected
+2026-03-31 20:15:35,569 [yor.assistant] INFO: YOR initialized successfully
+2026-03-31 20:15:37,588 [yor.router] WARNING: No match found for: what pick a colour
+2026-03-31 20:15:37,588 [yor.assistant] INFO: No command matched: what pick a colour
+2026-03-31 20:15:58,442 [yor.assistant] INFO: Waybar eyes connected
+2026-03-31 20:15:58,442 [yor.assistant] INFO: YOR initialized successfully

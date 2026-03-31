@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""
+yor — CLI entry point for the YOR AI assistant.
+
+Usage:
+    yor <natural language>        Process a command
+    yor --listen                  Start voice listening mode
+    yor --watch                   Watch system activity (eyes react)
+    yor --daemon                  Start background daemon
+    yor --learn                   Rebuild patterns from history
+    yor --status                  Show assistant status
+    yor --confirm <action>        Confirm a dangerous action
+    yor --export-dataset [path]   Export training data for fine-tuning
+    yor --help                    Show this help
+
+Examples:
+    yor turn off wifi
+    yor "set volume to 50"
+    yor increase brightness
+    yor open firefox
+    yor workspace 3
+"""
+
+import sys
+import os
+import json
+
+# Ensure the project root is in the path
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, PROJECT_ROOT)
+
+
+def print_banner():
+    """Print the YOR banner."""
+    print("\033[1;36m")
+    print("  ██╗   ██╗ ██████╗ ██████╗ ")
+    print("  ╚██╗ ██╔╝██╔═══██╗██╔══██╗")
+    print("   ╚████╔╝ ██║   ██║██████╔╝")
+    print("    ╚██╔╝  ██║   ██║██╔══██╗")
+    print("     ██║   ╚██████╔╝██║  ██║")
+    print("     ╚═╝    ╚═════╝ ╚═╝  ╚═╝")
+    print("\033[0m")
+
+
+def print_result(result: dict):
+    """Pretty-print a command result."""
+    if result.get("success"):
+        source = result.get("source", "")
+        source_tag = f" [{source}]" if source else ""
+        print(f"\033[1;32m✓\033[0m {result.get('message', 'Done')}\033[2m{source_tag}\033[0m")
+    else:
+        print(f"\033[1;31m✗\033[0m {result.get('message', 'Failed')}")
+
+    if result.get("needs_confirm"):
+        print(f"\033[1;33m  → Run: yor --confirm {result.get('action')}\033[0m")
+
+
+def main():
+    args = sys.argv[1:]
+
+    if not args or "--help" in args or "-h" in args:
+        print_banner()
+        print(__doc__.strip())
+        return
+
+    # Handle flags
+    if args[0] == "--status":
+        from core.assistant import YorAssistant
+        yor = YorAssistant()
+        status = yor.status()
+        print_banner()
+        print(f"  \033[1mName:\033[0m       {status['name']} v{status['version']}")
+        print(f"  \033[1mModules:\033[0m    {', '.join(status['modules_loaded'])}")
+        print(f"  \033[1mLLM:\033[0m        {'✓ Connected' if status['llm_available'] else '✗ Offline'}")
+        print(f"  \033[1mEyes:\033[0m       {'✓ Connected' if status['eyes_connected'] else '✗ Disabled'}")
+        print(f"  \033[1mCommands:\033[0m   {status['total_commands']}")
+        print(f"  \033[1mPatterns:\033[0m   {status['learned_patterns']}")
+        state = status.get("state", {})
+        if state.get("interaction_count"):
+            print(f"  \033[1mSession:\033[0m    {state['interaction_count']} interactions")
+            if state.get("last_input"):
+                print(f"  \033[1mLast:\033[0m       \"{state['last_input']}\" → {state.get('last_action')}")
+        return
+
+    if args[0] == "--listen":
+        from core.assistant import YorAssistant
+        from core.voice import VoiceListener
+        from core.activity_monitor import ActivityMonitor
+        print_banner()
+        print("  \033[1;33mVoice mode starting...\033[0m")
+        yor = YorAssistant()
+
+        # Start activity monitor so eyes react to desktop events
+        monitor = ActivityMonitor()
+        monitor.start()
+
+        def on_voice_command(text):
+            print(f"\n  \033[1;35m🎤\033[0m {text}")
+            result = yor.process(text)
+            print_result(result)
+
+        listener = VoiceListener(yor.settings, on_command=on_voice_command)
+        if listener.start(force=True):
+            yor.set_eye_emotion("Surprised")
+            print("  \033[1;32m✓ Listening...\033[0m (Ctrl+C to stop)")
+            try:
+                import time
+                while True:
+                    time.sleep(1)
+            except KeyboardInterrupt:
+                listener.stop()
+                monitor.stop()
+                yor.set_eye_emotion("Normal")
+                print("\n  Voice mode stopped.")
+        else:
+            monitor.stop()
+            print("  \033[1;31m✗ Voice mode unavailable\033[0m")
+            print("  Install: pip install vosk pyaudio")
+            print("  Download model: https://alphacephei.com/vosk/models")
+        return
+
+    if args[0] == "--watch":
+        from core.activity_monitor import ActivityMonitor
+        print_banner()
+        print("  \033[1;33m👁 Eye activity monitor starting...\033[0m")
+        print("  \033[1;32m✓ Watching...\033[0m (Ctrl+C to stop)")
+        print("  Eyes will react to window events, audio, and more.")
+        monitor = ActivityMonitor()
+        monitor.run()  # Blocks until Ctrl+C
+        print("\n  Activity monitor stopped.")
+        return
+
+    if args[0] == "--daemon":
+        from core.assistant import YorAssistant
+        from core.daemon import run_daemon
+        print_banner()
+        print("  \033[1;33mDaemon mode starting...\033[0m")
+        yor = YorAssistant()
+        run_daemon(yor)
+        return
+
+    if args[0] == "--learn":
+        from core.assistant import YorAssistant
+        yor = YorAssistant()
+        result = yor.learn()
+        print_result(result)
+        return
+
+    if args[0] == "--confirm":
+        if len(args) < 2:
+            print("Usage: yor --confirm <action_name>")
+            return
+        from core.assistant import YorAssistant
+        yor = YorAssistant()
+        result = yor.process_confirmed(args[1])
+        print_result(result)
+        return
+
+    if args[0] == "--export-dataset":
+        from core.assistant import YorAssistant
+        yor = YorAssistant()
+        output = args[1] if len(args) > 1 else None
+        dataset = yor.memory.export_training_data(output)
+        if output:
+            print(f"Exported {len(dataset)} entries to {output}")
+        else:
+            print(json.dumps(dataset, indent=2))
+        return
+
+    # Normal command processing
+    user_input = " ".join(args)
+    from core.assistant import YorAssistant
+    yor = YorAssistant()
+    result = yor.process(user_input)
+    print_result(result)
+
+
+if __name__ == "__main__":
+    main()

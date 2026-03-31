@@ -1,0 +1,92 @@
+{
+    "assistant": {
+        "name": "Yor",
+        "version": "1.0.0",
+        "log_level": "INFO",
+        "log_file": "logs/yor.log"
+    },
+    "llm": {
+        "enabled": true,
+        "provider": "ollama",
+        "base_url": "http://localhost:11434",
+        "model": "phi3",
+        "fallback_model": "mistral",
+        "timeout": 30,
+        "max_tokens": 256,
+        "temperature": 0.1
+    },
+    "voice": {
+        "enabled": false,
+        "model_path": "~/.local/share/vosk/model",
+        "wake_word": "hey yor",
+        "sample_rate": 16000,
+        "silence_timeout": 2.0
+    },
+    "daemon": {
+        "enabled": false,
+        "poll_interval": 30,
+        "rules": {
+            "battery_low": {
+                "enabled": true,
+                "threshold": 20,
+                "actions": ["brightness_down", "notify_battery"]
+            },
+            "battery_critical": {
+                "enabled": true,
+                "threshold": 10,
+                "actions": ["notify_critical", "suspend"]
+            },
+            "night_mode": {
+                "enabled": true,
+                "start_hour": 22,
+                "end_hour": 6,
+                "actions": ["brightness_set_10"]
+            },
+            "idle_lock": {
+                "enabled": false,
+                "idle_minutes": 15,
+                "actions": ["lock_screen"]
+            }
+        }
+    },
+    "eyes": {
+        "enabled": true,
+        "engine_path": "/home/amxnn05/Dev/testing/esp32-eyes/waybar-eyes",
+        "emotion_on_listening": "Surprised",
+        "system_emotions": {
+            "enabled": true,
+            "min_hold_seconds": 5,
+            "battery_thresholds": {
+                "critical": 10,
+                "low": 20,
+                "medium": 35
+            },
+            "cpu_threshold_high": 75,
+            "cpu_threshold_critical": 90,
+            "ram_threshold_critical": 90,
+            "idle_bored_minutes": 10,
+            "idle_sleepy_minutes": 20,
+            "idle_asleep_minutes": 30,
+            "night_start": 22,
+            "night_end": 6
+        }
+    },
+    "safety": {
+        "allow_shell_exec": false,
+        "whitelisted_scripts_dir": "scripts",
+        "max_history_entries": 10000,
+        "confirm_dangerous": true,
+        "dangerous_actions": ["shutdown", "reboot", "suspend"]
+    },
+    "learning": {
+        "enabled": true,
+        "auto_learn_interval": 50,
+        "pattern_confidence_threshold": 0.6,
+        "max_patterns": 500
+    },
+    "performance": {
+        "command_cache_size": 128,
+        "llm_cache_size": 64,
+        "llm_cache_ttl": 3600
+    }
+}

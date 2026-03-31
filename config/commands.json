@@ -1,0 +1,254 @@
+{
+    "wifi_on": {
+        "keywords": ["wifi on", "enable wifi", "turn on wifi", "connect internet", "internet on", "enable internet", "turn on internet"],
+        "module": "wifi",
+        "action": "on",
+        "params": {},
+        "description": "Enable WiFi"
+    },
+    "wifi_off": {
+        "keywords": ["wifi off", "disable wifi", "turn off wifi", "disconnect internet", "internet off", "disable internet", "turn off internet", "kill internet"],
+        "module": "wifi",
+        "action": "off",
+        "params": {},
+        "description": "Disable WiFi"
+    },
+    "wifi_status": {
+        "keywords": ["wifi status", "internet status", "am i connected", "connection status", "network status"],
+        "module": "wifi",
+        "action": "status",
+        "params": {},
+        "description": "Show WiFi status"
+    },
+    "wifi_list": {
+        "keywords": ["list networks", "available wifi", "scan wifi", "show networks", "wifi list", "list wifi"],
+        "module": "wifi",
+        "action": "list",
+        "params": {},
+        "description": "List available WiFi networks"
+    },
+    "wifi_connect": {
+        "keywords": ["connect to", "join network", "wifi connect"],
+        "module": "wifi",
+        "action": "connect",
+        "params": {"ssid": ""},
+        "description": "Connect to a WiFi network"
+    },
+    "volume_up": {
+        "keywords": ["volume up", "louder", "increase volume", "raise volume", "turn up volume", "more volume"],
+        "module": "volume",
+        "action": "up",
+        "params": {"step": 5},
+        "description": "Increase volume"
+    },
+    "volume_down": {
+        "keywords": ["volume down", "quieter", "decrease volume", "lower volume", "turn down volume", "less volume", "reduce volume"],
+        "module": "volume",
+        "action": "down",
+        "params": {"step": 5},
+        "description": "Decrease volume"
+    },
+    "volume_mute": {
+        "keywords": ["mute", "silence", "shut up", "mute volume", "mute audio", "mute sound"],
+        "module": "volume",
+        "action": "mute",
+        "params": {},
+        "description": "Mute audio"
+    },
+    "volume_unmute": {
+        "keywords": ["unmute", "unmute volume", "unmute audio", "unmute sound", "enable sound"],
+        "module": "volume",
+        "action": "unmute",
+        "params": {},
+        "description": "Unmute audio"
+    },
+    "volume_set": {
+        "keywords": ["set volume", "volume to"],
+        "module": "volume",
+        "action": "set",
+        "params": {"level": 50},
+        "description": "Set volume to specific level"
+    },
+    "volume_max": {
+        "keywords": ["max volume", "full volume", "volume max", "volume 100"],
+        "module": "volume",
+        "action": "set",
+        "params": {"level": 100},
+        "description": "Set volume to maximum"
+    },
+    "brightness_up": {
+        "keywords": ["brightness up", "brighter", "increase brightness", "more brightness", "turn up brightness"],
+        "module": "brightness",
+        "action": "up",
+        "params": {"step": 10},
+        "description": "Increase brightness"
+    },
+    "brightness_down": {
+        "keywords": ["brightness down", "dimmer", "decrease brightness", "less brightness", "turn down brightness", "dim screen"],
+        "module": "brightness",
+        "action": "down",
+        "params": {"step": 10},
+        "description": "Decrease brightness"
+    },
+    "brightness_set": {
+        "keywords": ["set brightness", "brightness to"],
+        "module": "brightness",
+        "action": "set",
+        "params": {"level": 50},
+        "description": "Set brightness to specific level"
+    },
+    "brightness_set_10": {
+        "keywords": ["minimum brightness", "lowest brightness"],
+        "module": "brightness",
+        "action": "set",
+        "params": {"level": 10},
+        "description": "Set brightness to minimum"
+    },
+    "app_open": {
+        "keywords": ["open", "launch", "start", "run"],
+        "module": "apps",
+        "action": "open",
+        "params": {"app": ""},
+        "description": "Open an application"
+    },
+    "app_close": {
+        "keywords": ["close", "kill", "quit", "exit", "terminate"],
+        "module": "apps",
+        "action": "close",
+        "params": {"app": ""},
+        "description": "Close an application"
+    },
+    "app_list": {
+        "keywords": ["running apps", "list apps", "running programs", "what's running", "active apps"],
+        "module": "apps",
+        "action": "list",
+        "params": {},
+        "description": "List running applications"
+    },
+    "hypr_workspace": {
+        "keywords": ["workspace", "go to workspace", "switch workspace", "move to workspace"],
+        "module": "hyprland",
+        "action": "workspace",
+        "params": {"number": 1},
+        "description": "Switch to workspace"
+    },
+    "hypr_fullscreen": {
+        "keywords": ["fullscreen", "toggle fullscreen", "maximize", "full screen"],
+        "module": "hyprland",
+        "action": "fullscreen",
+        "params": {},
+        "description": "Toggle fullscreen"
+    },
+    "hypr_close_window": {
+        "keywords": ["close window", "kill window", "close this"],
+        "module": "hyprland",
+        "action": "close_window",
+        "params": {},
+        "description": "Close active window"
+    },
+    "hypr_float": {
+        "keywords": ["float window", "toggle float", "floating"],
+        "module": "hyprland",
+        "action": "toggle_float",
+        "params": {},
+        "description": "Toggle window floating"
+    },
+    "hypr_move_left": {
+        "keywords": ["move window left", "move left"],
+        "module": "hyprland",
+        "action": "move",
+        "params": {"direction": "l"},
+        "description": "Move window left"
+    },
+    "hypr_move_right": {
+        "keywords": ["move window right", "move right"],
+        "module": "hyprland",
+        "action": "move",
+        "params": {"direction": "r"},
+        "description": "Move window right"
+    },
+    "sys_battery": {
+        "keywords": ["battery", "battery status", "battery level", "how much battery", "charge level"],
+        "module": "system",
+        "action": "battery",
+        "params": {},
+        "description": "Show battery status"
+    },
+    "sys_info": {
+        "keywords": ["system info", "system status", "cpu usage", "ram usage", "memory usage", "how much ram"],
+        "module": "system",
+        "action": "info",
+        "params": {},
+        "description": "Show system info"
+    },
+    "sys_shutdown": {
+        "keywords": ["shutdown", "power off", "turn off computer", "shut down"],
+        "module": "system",
+        "action": "shutdown",
+        "params": {},
+        "description": "Shutdown system"
+    },
+    "sys_reboot": {
+        "keywords": ["reboot", "restart", "restart computer"],
+        "module": "system",
+        "action": "reboot",
+        "params": {},
+        "description": "Reboot system"
+    },
+    "sys_suspend": {
+        "keywords": ["suspend", "sleep", "sleep mode", "go to sleep"],
+        "module": "system",
+        "action": "suspend",
+        "params": {},
+        "description": "Suspend system"
+    },
+    "sys_lock": {
+        "keywords": ["lock", "lock screen", "lock computer"],
+        "module": "system",
+        "action": "lock",
+        "params": {},
+        "description": "Lock screen"
+    },
+    "sys_uptime": {
+        "keywords": ["uptime", "how long running"],
+        "module": "system",
+        "action": "uptime",
+        "params": {},
+        "description": "Show system uptime"
+    },
+    "notify_battery": {
+        "keywords": [],
+        "module": "system",
+        "action": "notify",
+        "params": {"message": "Battery is low!"},
+        "description": "Send battery low notification"
+    },
+    "notify_critical": {
+        "keywords": [],
+        "module": "system",
+        "action": "notify",
+        "params": {"message": "Battery critical! Suspending soon."},
+        "description": "Send critical battery notification"
+    },
+    "lock_screen": {
+        "keywords": ["lock screen"],
+        "module": "system",
+        "action": "lock",
+        "params": {},
+        "description": "Lock the screen"
+    },
+    "script_run": {
+        "keywords": ["run script", "execute script"],
+        "module": "scripts",
+        "action": "run",
+        "params": {"name": ""},
+        "description": "Run a user script"
+    },
+    "script_list": {
+        "keywords": ["list scripts", "my scripts", "available scripts"],
+        "module": "scripts",
+        "action": "list",
+        "params": {},
+        "description": "List available scripts"
+    }
+}
